@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
 <title>My Budget</title>
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="My Budget">
@@ -32,6 +32,8 @@ input[type=date],input[type=month]{-webkit-appearance:none;appearance:none;text-
 .item b{white-space:nowrap;font-variant-numeric:tabular-nums}
 #toggle{margin-top:24px;background:none;color:var(--m)}
 #bar button{box-shadow:0 0 0 6px var(--bg)}
+input,select,textarea{font-size:17px}
+html{touch-action:manipulation}
 </style></head><body>
 <section id="summary"><span class="m">Money left</span><h1 id="left"></h1><div id="daily"></div></section>
 <main id="home"><label>Money should last until<input type="date" id="until"></label>
